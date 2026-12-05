@@ -20,3 +20,19 @@ Superlinked has permission to republish this project as an example.
   * `CUSTOMER_TRANSACTION`: Processes customer inquiries and holds financial commitments for manual owner approval[cite: 4].
 * **Superlinked (SIE) Integration:** Leverages `sie-sdk` for entity extraction (`gliner_multi-v2.1`) and dense vector embeddings (`bge-m3`)[cite: 5, 7].
 * **Safety & Guardrails:** Built-in checks to ensure money-committing actions wait for human approval while blocking unvetted replies[cite: 4].
+
+
+
+
+Workflow: Multi-level WhatsApp & chat routing for Indian MSME owners, managing project updates, owner tags, strict channel monitoring, and customer orders.
+Input: WhatsApp Hinglish messages, voice transcripts, and image OCR text across 4 chat permission levels.
+Action: Extracts structured JSON data, classifies intent, sends owner summaries for project chats, draft replies for direct tags, and holds financial actions for human approval.
+Proof: Runs 5 automated test cases validating role-based routing, entity matching, and safety guard interventions.
+
+Superlinked has permission to republish this project as an example.
+
+## Setup Instructions
+
+1. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
